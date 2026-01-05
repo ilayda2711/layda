@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1767600665 source:c:\users\Ýlayda\desktop\yeni klasör\proje\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+
